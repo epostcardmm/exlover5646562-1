@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="my">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> .. 💙</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Padauk:wght@400;700&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: 'Padauk', 'Poppins', sans-serif;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            /* Sky Blue Base & Grid Background */
+            background-color: #e0f2fe;
+            background-image: 
+                linear-gradient(to right, rgba(2, 132, 199, 0.14) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(2, 132, 199, 0.14) 1px, transparent 1px),
+                radial-gradient(circle at 50% 50%, #f0f9ff 0%, #bae6fd 100%);
+            background-size: 32px 32px, 32px 32px, 100% 100%;
+            padding: 20px;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .floating-heart {
+            position: absolute;
+            font-size: 24px;
+            color: rgba(2, 132, 199, 0.55);
+            user-select: none;
+            pointer-events: none;
+            animation: floatUp 8s linear infinite;
+        }
+
+        @keyframes floatUp {
+            0% { transform: translateY(100vh) rotate(0deg); opacity: 1; }
+            100% { transform: translateY(-100px) rotate(360deg); opacity: 0; }
+        }
+
+        /* Frame Card အဖြူရောင်ကို ဖျက်ပြီး Transparent Container အဖြစ် ပြောင်းထားသည် */
+        .card {
+            background: transparent;
+            border: none;
+            box-shadow: none;
+            padding: 20px;
+            text-align: center;
+            max-width: 420px;
+            width: 100%;
+            position: relative;
+            z-index: 10;
+        }
+
+        .gif-wrapper {
+            width: 190px;
+            height: 190px;
+            margin: 0 auto 20px;
+            position: relative;
+            background: transparent;
+        }
+
+        .gift-img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+            background: transparent;
+            mix-blend-mode: multiply; /* ပုံရဲ့ အဖြူရောင်နောက်ခံကို Grid နဲ့ တစ်သားတည်းဖြစ်စေရန် */
+        }
+
+        h2 {
+            color: #0369a1;
+            font-size: 25px;
+            font-weight: 700;
+            margin-bottom: 25px;
+            line-height: 1.4;
+            text-shadow: 0 2px 10px rgba(255, 255, 255, 0.8);
+        }
+
+        .floating-warning {
+            position: absolute;
+            color: #0284c7;
+            font-size: 15px;
+            font-weight: bold;
+            background: rgba(255, 255, 255, 0.95);
+            border: 1px solid #bae6fd;
+            padding: 6px 14px;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(2, 132, 199, 0.25);
+            pointer-events: none;
+            z-index: 99;
+            animation: fadeInOut 2.5s forwards;
+            white-space: nowrap;
+        }
+
+        @keyframes fadeInOut {
+            0% { opacity: 0; transform: scale(0.5); }
+            20% { opacity: 1; transform: scale(1); }
+            80% { opacity: 1; }
+            100% { opacity: 0; transform: translateY(-20px); }
+        }
+
+        .btn-group {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 15px;
+            min-height: 80px;
+            margin-top: 10px;
+        }
+
+        button {
+            border: none;
+            border-radius: 50px;
+            font-weight: 700;
+            font-family: 'Padauk', sans-serif;
+            cursor: pointer;
+            transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            outline: none;
+        }
+
+        .yes-btn {
+            background: linear-gradient(135deg, #0284c7, #38bdf8);
+            color: white;
+            font-size: 20px;
+            padding: 14px 28px;
+            box-shadow: 0 8px 20px rgba(2, 132, 199, 0.35);
+        }
+
+        .no-btn {
+            background: linear-gradient(135deg, #f43f5e, #fb7185);
+            color: white;
+            font-size: 18px;
+            padding: 14px 28px;
+            box-shadow: 0 8px 20px rgba(244, 63, 94, 0.3);
+        }
+
+        .celebrate-title {
+            color: #0369a1;
+            font-size: 26px;
+            font-weight: bold;
+            margin-top: 15px;
+            text-shadow: 0 2px 10px rgba(255, 255, 255, 0.8);
+        }
+
+        .celebrate-desc {
+            color: #0284c7;
+            font-size: 18px;
+            margin-top: 10px;
+            font-weight: 600;
+            text-shadow: 0 2px 10px rgba(255, 255, 255, 0.8);
+        }
+    </style>
+</head>
+<body>
+
+<div class="floating-heart" style="left: 10%; animation-duration: 7s;">💙</div>
+<div class="floating-heart" style="left: 25%; animation-duration: 10s; animation-delay: 1s;">🩵</div>
+<div class="floating-heart" style="left: 45%; animation-duration: 8s; animation-delay: 2s;">☁️</div>
+<div class="floating-heart" style="left: 70%; animation-duration: 9s; animation-delay: 0.5s;">✨</div>
+<div class="floating-heart" style="left: 85%; animation-duration: 11s; animation-delay: 1.5s;">💙</div>
+
+<div class="card" id="card">
+    <div class="gif-wrapper">
+        <img id="gift" class="gift-img" src="https://media.tenor.com/YlTDEHPGL38AAAAi/bubu-dudu-sseeyall.gif">
+    </div>
+    <h2>ရည်းစားဟောင်းလေး<br>ကိုယ့်ဆီပြန်လာပေးပါလား</h2>
+    <div class="btn-group">
+        <button id="yesBtn" class="yes-btn" onclick="sayYes()">ပြန်လာမယ်</button>
+        <button id="noBtn" class="no-btn" onclick="sayNo()">ငြင်းတယ်</button>
+    </div>
+</div>
+
+<script>
+    const FORMSPREE_URL = "";
+
+    const gifs = [
+        "https://media.tenor.com/YwMvMQCfpa0AAAAi/bubu-dudu-seeyall.gif",
+        "https://media.tenor.com/I0A4JG4CK4kAAAAi/bubu-dudu.gif",
+        "https://media.tenor.com/A50RHpqLYqEAAAAi/bubu-dudu-sseeyall.gif",
+        "https://media.tenor.com/60NAbHvQJHcAAAAi/%C3%B4m.gif"
+    ];
+
+    const warnings = [
+        "တကယ်ပဲ ငြင်းမှာလား? 🥺",
+        "PLEASE!!... 💔",
+        "ပြန်လာပေးပါ... 💙",
+        "မနှိပ်ပါနဲ့တော့...😭",
+        "Try Again!!"
+    ];
+
+    let yesScale = 1;
+    let noScale = 1;
+    let gifIndex = 0;
+    let noClickCount = 0;
+
+    let audioCtx = null;
+    function initAudio() {
+        if (!audioCtx) {
+            audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+        }
+    }
+
+    function playNoSound() {
+        initAudio();
+        if(!audioCtx) return;
+
+        let osc = audioCtx.createOscillator();
+        let gain = audioCtx.createGain();
+
+        osc.type = 'square';
+        osc.frequency.setValueAtTime(150, audioCtx.currentTime);
+        osc.frequency.setValueAtTime(100, audioCtx.currentTime + 0.1);
+
+        gain.gain.setValueAtTime(0.9, audioCtx.currentTime);
+        gain.gain.exponentialRampToValueAtTime(0.01, audioCtx.currentTime + 0.25);
+
+        osc.connect(gain);
+        gain.connect(audioCtx.destination);
+
+        osc.start();
+        osc.stop(audioCtx.currentTime + 0.25);
+    }
+
+    function playYesSound() {
+        initAudio();
+        if(!audioCtx) return;
+
+        const notes = [440, 554.37, 659.25, 880];
+        notes.forEach((freq, index) => {
+            let osc = audioCtx.createOscillator();
+            let gain = audioCtx.createGain();
+
+            osc.type = 'sine';
+            osc.frequency.value = freq;
+
+            let startTime = audioCtx.currentTime + (index * 0.1);
+            gain.gain.setValueAtTime(0.6, startTime);
+            gain.gain.exponentialRampToValueAtTime(0.01, startTime + 0.3);
+
+            osc.connect(gain);
+            gain.connect(audioCtx.destination);
+
+            osc.start(startTime);
+            osc.stop(startTime + 0.3);
+        });
+    }
+
+    function sayNo() {
+        playNoSound(); 
+        noClickCount++;
+        gifIndex = (gifIndex + 1) % gifs.length;
+        
+        const giftImg = document.getElementById('gift');
+        giftImg.src = gifs[gifIndex];
+
+        const randomWarning = warnings[Math.floor(Math.random() * warnings.length)];
+        
+        createFloatingWarning(randomWarning);
+
+        yesScale += 0.35;
+        noScale -= 0.15;
+        if (noScale < 0.2) noScale = 0.2;
+
+        document.getElementById('yesBtn').style.transform = `scale(${yesScale})`;
+        document.getElementById('noBtn').style.transform = `scale(${noScale})`;
+    }
+
+    function createFloatingWarning(text) {
+        const warningEl = document.createElement('div');
+        warningEl.className = 'floating-warning';
+        warningEl.innerText = text;
+
+        const randomX = Math.random() * (window.innerWidth - 180);
+        const randomY = Math.random() * (window.innerHeight - 100);
+
+        warningEl.style.left = `${randomX}px`;
+        warningEl.style.top = `${randomY}px`;
+
+        document.body.appendChild(warningEl);
+
+        setTimeout(() => {
+            warningEl.remove();
+        }, 2500);
+    }
+
+    function sayYes() {
+        playYesSound(); 
+        document.getElementById('card').innerHTML = `
+            <div class="gif-wrapper">
+                <img class="gift-img" src="https://media.tenor.com/_YoesJxE1tYAAAAi/panda-%C3%B6p%C3%BCc%C3%BCk.gif">
+            </div>
+            <div class="celebrate-title">ဟိဟိ ကိုလည်းမင်းကိုချစ်နေသေးတယ် 🥰💙</div>
+            <div class="celebrate-desc">အရင်ထပ်ပိုချစ်ပေးမှာပါ အခွင့်ရေးလေးထပ်ပေးပါဦး‌နော် ✨</div>
+        `;
+
+        if (FORMSPREE_URL) {
+            fetch(FORMSPREE_URL, {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({
+                    message: "သူ 'လက်ခံတဲ့' ခလုတ်ကို နှိပ်လိုက်ပါပြီ! 💙🥰",
+                    no_clicked_times: `"ငြင်တဲ့ခလုပ်ကို" ကို ${noClickCount} ကြိမ် နှိပ်ခဲ့ပါသည်။`,
+                    date: new Date().toLocaleString()
+                })
+            }).catch(err => console.log('Mail sent error:', err));
+        }
+    }
+</script>
+
+</body>
+</html>
